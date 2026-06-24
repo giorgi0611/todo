@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ToDo Manager Pro</h1>
+        
+        <form id="todo-form">
+            <input type="text" id="title" placeholder="Lorem ipsum title..." required>
+            <textarea id="description" placeholder="Lorem ipsum dolor sit amet description..." rows="2" required></textarea>
+            
+            <div class="form-row">
+                <select id="priority" required>
+                    <option value="" disabled selected>აირჩიე პრიორიტეტი</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+                <input type="date" id="due-date" required>
+            </div>
+            <button type="submit" id="submit-btn">დამატება</button>
+        </form>
+
+        <div class="controls">
+            <div class="filter-group">
+                <label for="filter-priority">გაფილტვრა:</label>
+                <select id="filter-priority">
+                    <option value="all">ყველა პრიორიტეტი</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+            </div>
+            <button id="sort-btn">ვადით დალაგება</button>
+        </div>
+
+        <ul id="todo-list" class="todo-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
